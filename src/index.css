@@ -1,0 +1,7 @@
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; margin: 0; }
+body {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  color: #222;
+  background: radial-gradient(circle at 30% 40%, #ffffff, #cfd8d4 70%);
+}
