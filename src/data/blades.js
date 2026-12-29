@@ -1,7 +1,11 @@
-// One entry per blade on the dashboard. Add, remove or reorder freely.
+// One entry per blade, left to right. `color` tints the blade when it's open.
 export const blades = [
-  { id: 'projects', label: 'Projects', color: '#5fb336' },
-  { id: 'experience', label: 'Experience', color: '#2f8fd8' },
-  { id: 'skills', label: 'Skills', color: '#e3a21a' },
-  { id: 'about', label: 'About', color: '#8a8a8a' },
+  { id: 'about', label: 'about', title: 'About Me', color: '#d9a443' },
+  { id: 'projects', label: 'projects', title: 'Projects', color: '#6f9fd1' },
+  { id: 'experience', label: 'experience', title: 'Experience', color: '#7fb547' },
+  { id: 'skills', label: 'skills', title: 'Skills', color: '#c96f4a' },
+  { id: 'contact', label: 'contact', title: 'Contact', color: '#9a86c4' },
 ]
+
+// Blade that is open when the page loads
+export const startBlade = 1
